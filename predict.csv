@@ -1,0 +1,41 @@
+Username,Age,Gender,Symptoms,Predicted Disease,Confidence
+shweta,21,Female,"abdominal pain, abnormal menstruation",Fungal infection,51.00%
+pankaj,21,Male,"bladder discomfort, blister, coma",AIDS,33.00%
+ee,45,Female,"acidity, acute liver failure",Fungal infection,40.00%
+gh,89,Female,"acidity, acute liver failure",Fungal infection,40.00%
+
+shivi,67,Female,"abnormal menstruation, acidity",Fungal infection,76.00%
+gg,78,Female,"headache, high fever",Dimorphic hemmorhoids(piles),12.00%
+mm,89,Female,"acute liver failure, altered sensorium",Fungal infection,76.00%
+amit,89,Male,"anxiety, back pain, belly pain",Allergy,100.00%
+amit,89,Male,"bloody stool, blurred and distorted vision, breathlessness",AIDS,35.00%
+amit,49,Male,acidity,Fungal infection,31.00%
+amit,49,Male,chest pain,Dimorphic hemmorhoids(piles),12.00%
+amit,49,Male,fever,Gastroenteritis,42.00%
+amit,49,Male,high fever,Dimorphic hemmorhoids(piles),14.00%
+amit,49,Male,internal itching,Dimorphic hemmorhoids(piles),13.00%
+jhh,56,Female,"anxiety, back pain",Allergy,83.00%
+shweta,21,Female,irregular sugar level,Dimorphic hemmorhoids(piles),13.00%
+shweta,21,Female,"indigestion, irregular sugar level",Migraine,12.00%
+ss,19,Female,"anxiety, back pain, belly pain",Allergy,100.00%
+ss,19,Female,"anxiety, back pain, belly pain, bladder discomfort, blister",Allergy,70.00%
+ss,19,Female,"breathlessness, brittle nails",Drug Reaction,65.00%
+ss,19,Female,"blurred and distorted vision, breathlessness, brittle nails",Drug Reaction,61.00%
+ss,19,Female,"blurred and distorted vision, breathlessness, brittle nails",Drug Reaction,61.00%
+ss,19,Female,"blurred and distorted vision, breathlessness, brittle nails, chest pain, chills",Drug Reaction,53.00%
+ss,19,Female,"cramps, dark urine, dehydration",Gastroenteritis,41.00%
+ss,19,Female,"dehydration, depression",Heart attack,81.00%
+ss,19,Female,"excessive hunger, extra marital contacts",Dengue,29.00%
+ss,19,Female,"dischromic  patches, distention of abdomen",Paralysis (brain hemorrhage),22.00%
+ss,19,Female,"dizziness, drying and tingling lips",Jaundice,41.00%
+shwettaa,56,Female,"acidity, acute liver failure",Fungal infection,43.00%
+shwettaa,56,Female,"acidity, acute liver failure, mild fever, muscle pain",Varicose veins,41.00%
+shwettaa,56,Female,"vomiting, watering from eyes",Acne,86.00%
+shwettaa,56,Female,"dischromic  patches, distention of abdomen",Paralysis (brain hemorrhage),24.00%
+shwettaa,56,Female,"diarrhoea, dischromic  patches, distention of abdomen",Gastroenteritis,39.00%
+shwettaa,56,Female,"red eyes, pain in eyes, swelling",Urinary tract infection,61.00%
+shweta,21,Female,"back pain, belly pain",Allergy,81.00%
+sger,33,Female,"congestion, constipation, continuous feel of urine",AIDS,51.00%
+sger,33,Female,fever,Gastroenteritis,51.00%
+sahil,221,Male,"acute liver failure, altered sensorium",Fungal infection,73.00%
+sahil,21,Male,"back pain, belly pain",Allergy,73.00%
